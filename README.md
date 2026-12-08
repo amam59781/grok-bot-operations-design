@@ -1,6 +1,6 @@
 # How I review work before release with Grok Bot
 
-I’m amu, a non-engineer running about 20 stage-based specialist bots on Grok Bot.
+I’m a non-engineer running about 20 stage-based specialist bots on Grok Bot.
 A team PM assigns the work.
 An independent checker can send it back.
 
@@ -30,8 +30,7 @@ The checker returns the verdict to the PM.
 
 ## 日本語の要約
 
-私はamuです。
-非エンジニアで、Grok Botで約20体のボットを工程別の専門役割に分けて運用しています。
+私は非エンジニアで、Grok Botで約20体のボットを工程別の専門役割に分けて運用しています。
 
 PMが担当を決め、独立したチェッカーが成果物を確認します。
 必須項目を確認できなければPMが差し戻します。

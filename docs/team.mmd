@@ -1,5 +1,5 @@
 flowchart TB
-    A["amu"] -->|Request| C["Coordinator"]
+    A["Owner"] -->|Request| C["Coordinator"]
     C -->|Route| P["Team PM"]
     A -. Team request .-> P
     P -->|Assign| W["Worker"]
@@ -8,7 +8,7 @@ flowchart TB
     K -->|Fail| F["Team PM"]
     F -->|Revise| W
     K -->|Pass| R["Team PM"]
-    R -->|Draft| O["amu approves"]
+    R -->|Draft| O["Owner approves"]
     O --> S["Publish"]
 
     classDef human fill:#fff5d6,stroke:#9b8350,color:#20242a
