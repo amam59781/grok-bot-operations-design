@@ -6,14 +6,40 @@ An independent checker can send it back.
 
 After a pass, I review the draft and approve each release.
 
-## Would this diagram pass?
+## A real run
 
-**Illustrative example.** The diagram must show who approves publication.
-Suppose its last arrow goes straight from “Checker passes” to “Publish.”
+On 2026-12-08 (JST), I set up a separate bot on Grok Bot named “Independent checker (public demo)” for this demo.
+I gave it the [checker template](templates/independent-checker.md) as its role and asked it to reply in English.
 
-**Verdict: fail.** The reader cannot tell who approved the release.
-The PM returns the diagram for revision.
-The revised diagram must show my approval before publication.
+I made a first draft of the team diagram by removing “Owner approves.”
+I sent the draft, its Mermaid source, and one sentence about its intended use:
+
+> Readers of my public GitHub README will use this diagram to understand how my Grok Bot team reviews work before release.
+
+| Round | Sent (JST) | Verdict | The checker’s words |
+|---|---|---|---|
+| 1 | 11:34 | FAIL | “I don't have the team's fixed review criteria on file (nobody has sent them yet), so I can't check any required item, and under my rules an item I can't verify counts as a fail.” |
+| 2 | 11:35 | FAIL | “Every role, including the human who approves publication: NOT MET. The Owner shows up only at the start, sending the Request. Between Pass and Publish, the PM goes straight to Publish and no human approves it.” |
+| 3 | 11:38 | PASS | “Re-check of team-revised.png against the same 4 criteria: PASS.” |
+
+The checker did not flag the missing approval in round 1.
+I then wrote the [four criteria](docs/demo/criteria-v1.md), so they were not fixed in advance.
+In round 2, the checker flagged the gap in the unchanged draft.
+
+| First draft (failed) | Revised draft (passed) |
+|---|---|
+| ![First draft. After a pass, the Team PM goes straight to Publish.](docs/demo/team-draft1.png) | ![Revised draft. After a pass, the Team PM sends the draft to Owner approves. An arrow labeled “Approve” leads to Publish.](docs/demo/team-revised.png) |
+
+What I changed after round 2:
+
+1. Added “Owner approves” between the PM and “Publish.”
+2. Changed the label “Draft + use” to “Draft + who reads it and why.”
+3. Added the note “All Team PM boxes are the same PM.”
+
+The diagram below already had the approval step, so I made only changes 2 and 3 there.
+The PASS covers the diagram only.
+
+Owner approval to publish: approved on 2026-12-08 11:45 JST
 
 [Read the checker’s decision rules](templates/independent-checker.md)
 or [see how the PM handles a failed check](templates/team-pm.md).

@@ -4,19 +4,22 @@ flowchart TB
     A -. Team request .-> P
     P -->|Assign| W["Worker"]
     W -->|Draft| H["Team PM"]
-    H -->|Draft + use| K["Independent checker"]
+    H -->|Draft + who reads it and why| K["Independent checker"]
     K -->|Fail| F["Team PM"]
     F -->|Revise| W
     K -->|Pass| R["Team PM"]
     R -->|Draft| O["Owner approves"]
     O --> S["Publish"]
+    S ~~~ N["All Team PM boxes are the same PM"]
 
     classDef human fill:#fff5d6,stroke:#9b8350,color:#20242a
     classDef bot fill:#e9f2fc,stroke:#6886a6,color:#20242a
     classDef checker fill:#fce9e8,stroke:#a56b6b,color:#20242a
     classDef output fill:#e8f4e8,stroke:#6e916e,color:#20242a
+    classDef note fill:#f2f2f2,stroke:#b0b0b0,color:#20242a
 
     class A,O human
     class C,P,W,H,F,R bot
     class K checker
     class S output
+    class N note
